@@ -1,8 +1,41 @@
-# TRRIBÚ · Meta Ads · Reel de Pao (Parte 1) — Entrega V2 · 16-dic-2026
+# TRRIBÚ · Meta Ads · Reel de Pao (Parte 1) — Entrega V2.1 · 16-dic-2026
 
 V2: nueva estructura narrativa. La pieza abre con «TRRIBÚ es una marca peruana para el cuidado del pelo. Pero no es una marca cualquiera» con el gancho visual encima, y recién después viene «Creé TRRIBÚ pensando en mi tribu…».
 
-## 1. Entregables
+## 0. Versión de 30 s (aprobada el 16-dic)
+
+Misma estructura V2 (abre con «TRRIBÚ es una marca peruana…»), con dos recortes aprobados para cerrar en 30.00 s exactos:
+
+| Archivo | Duración | Qué cambia frente a la de 33.2 s |
+|---|---|---|
+| `TRRIBU_PAO_META_ADS_A_PERTENENCIA_30S.mp4` | 30.00 s | Se quitan «¿Sí o no?» (00:26.30 → 00:27.08) y «una marca con la cual me quisiera quedar» (00:33.95 → 00:36.30). Cierre gráfico 3.53 s. |
+| `TRRIBU_PAO_META_ADS_B_RECONOCIMIENTO_30S.mp4` | 30.00 s | idem |
+| `extras-sin-musica/…_30S_SIN_MUSICA.mp4` | 30.00 s | idem, sin cama musical |
+
+Transcripción de la versión de 30 s:
+
+> TRRIBÚ es una marca peruana para el cuidado del pelo. Pero no es una marca cualquiera.
+> Creé TRRIBÚ pensando en mi tribu. Sí, para ti, para mí, para las chicas de 40, de 50, de 60 y más.
+> Porque con los años empezamos a cambiar. Y nuestro pelo, ojo, también cambia.
+> A mí me hubiera encantado encontrar una marca que entendiera mi pelo, y que me acompañara en esta etapa.
+> Por eso creé TRRIBÚ para nosotras.
+
+Voz de Pao: 00:00.00 – 00:26.47. Cierre gráfico: 00:26.47 – 00:30.00.
+
+| Posición en la pieza | TC original | Fragmento |
+|---|---|---|
+| 00:00.00 → 00:04.84 | 00:06.88 → 00:11.72 | «TRRIBÚ es una marca peruana para el cuidado del pelo. Pero no es una marca cualquiera.» |
+| 00:04.84 → 00:15.52 | 00:15.62 → 00:26.30 | «Creé TRRIBÚ pensando en mi tribu… de 60 y más. Porque con los años empezamos a cambiar.» |
+| 00:15.52 → 00:22.39 | 00:27.08 → 00:33.95 | «Y nuestro pelo, ojo, también cambia. A mí me hubiera encantado encontrar una marca que entendiera mi pelo,» |
+| 00:22.39 → 00:23.87 | 00:36.30 → 00:37.78 | «y que me acompañara en esta etapa.» |
+| 00:23.87 → 00:26.47 | 00:41.12 → 00:43.72 | «Por eso creé TRRIBÚ para nosotras.» |
+| 00:26.47 → 00:30.00 | gráfico | Logo · «Marca peruana para el cuidado del pelo.» · «Para el pelo que está cambiando.» · «Síguenos y sé parte desde el principio.» |
+
+Cortes verificados contra el audio: «cambiar» termina en 00:26.10 y «¿Sí o no?» ocupa 00:26.40 → 00:26.93; «y nuestro» arranca en 00:27.22 (el corte 00:26.30 → 00:27.08 cae en silencio por ambos lados). «pelo,» termina en 00:33.72 y «quedar» en 00:36.20; «y que me acompañara» arranca en 00:36.43 (corte 00:33.95 → 00:36.30, también en silencio). Los cuatro cortes de voz de la pieza se disimulan con cambios suaves de encuadre.
+
+Las portadas son las mismas de la V2 (el arranque no cambia).
+
+## 1. Entregables (versión de 33.2 s, se mantiene como referencia)
 
 | Archivo | Qué es | Duración | Formato |
 |---|---|---|---|
