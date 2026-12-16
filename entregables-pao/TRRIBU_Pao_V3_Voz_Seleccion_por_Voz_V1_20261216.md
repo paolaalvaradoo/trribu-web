@@ -17,7 +17,11 @@ Conclusión: **la toma IMG_7718 es la de mejor voz del lote**, y no era la publi
 
 ## Orden del montaje V3
 
-1. Gancho (7718) → 2. Presentación (7718) → 3. Deseo (7718) → 4. Razón con «40, 50, 60» (7718) → 5. Identificación (7717) → 6. Cierre (7697) → tarjetas.
+1. Gancho (7718, 0–6 s) → 2. Presentación «Hola, soy Pao y estoy detrás de TRRIBÚ» (7718, 6–9 s) → 3. Qué es: «TRRIBÚ es una marca peruana para el cuidado del pelo» (7718, 9–13 s) → 4. Deseo (7718, 13–21 s) → 5. Razón con «40, 50, 60» (7718, 21–30 s) → 6. Identificación (7717, 30–34 s) → 7. Cierre (7697, 34–37 s) → tarjetas (37–40.5 s).
+
+El bloque 3 se agregó a pedido: sin él, quien no conoce TRRIBÚ no sabe qué es. Se eligió la toma 7718 (39.1 s) por continuidad de voz; 7715 y 7714 tenían algo más de entonación pero una pausa más larga después de «TRRIBÚ».
+
+Uniones revisadas: después de «detrás de TRRIBÚ» y después de «en esta etapa» se dejó medio segundo de aire para que no suene cortado. En la toma 7718 dices «en esta etapa» sin «de mi vida»; así está en el bruto, no es un corte.
 
 La presentación va después del gancho, no antes: primero se gana la atención, después se dice quién habla. Y la razón va después del deseo para no decir «TRRIBÚ» tres veces seguidas.
 
@@ -32,13 +36,13 @@ La presentación va después del gancho, no antes: primero se gana la atención,
 
 | Archivo | Duración |
 |---|---|
-| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V3-voz_20261216.mp4` | 36.4 s, −14.4 LUFS |
-| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V3-voz_20261216.mp4` (sin textos ni música, con color) | 31.9 s |
-| `TRRIBU_Pao_Fundadora_V3-voz_SINCOLOR_SINTEXTO_20261216.mp4` (para CapCut) | 31.9 s |
+| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V3-voz_20261216.mp4` | 40.5 s, −14.3 LUFS |
+| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V3-voz_20261216.mp4` (sin textos ni música, con color) | 36.6 s |
+| `TRRIBU_Pao_Fundadora_V3-voz_SINCOLOR_SINTEXTO_20261216.mp4` (para CapCut) | 36.6 s |
 
 Transcripción verificada por reconocimiento de voz sobre el archivo final:
 
-> Con los años empezamos a cambiar, ¿sí o no? Y nuestro pelo, ojo, también cambia. Hola, soy Pao y estoy detrás de TRRIBÚ. A mí me hubiera encantado encontrar una marca que entendiera mi pelo, una marca con la cual me quisiera quedar y que me acompañara en esta etapa. Creé TRRIBÚ pensando en mi tribu. Sí, para ti, para mí, para las chicas de 40, de 50, de 60 y más. Creo que no soy la única que está buscando algo parecido. Por eso creé TRRIBÚ para nosotras.
+> Con los años empezamos a cambiar, ¿sí o no? Y nuestro pelo, ojo, también cambia. Hola, soy Pao y estoy detrás de TRRIBÚ. TRRIBÚ es una marca peruana para el cuidado del pelo. A mí me hubiera encantado encontrar una marca que entendiera mi pelo, una marca con la cual me quisiera quedar y que me acompañara en esta etapa. Creé TRRIBÚ pensando en mi tribu. Sí, para ti, para mí, para las chicas de 40, de 50, de 60 y más. Creo que no soy la única que está buscando algo parecido. Por eso creé TRRIBÚ para nosotras.
 
 ## Recomendación de pauta
 
