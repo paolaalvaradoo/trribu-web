@@ -1,5 +1,7 @@
 # TRRIBÚ · Video 2 · Pao, la fundadora · Guion por clips y método de rodaje
 
+_Revisión 16 dic 2026: clip 1 reescrito con las palabras de Pao._
+
 ## 1. Diagnóstico del guion original
 
 | Qué funciona | Qué frena |
@@ -18,7 +20,7 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 
 | # | Clip | Texto | Función | Voz |
 |---|---|---|---|---|
-| 1 🎣 | MAFALDA | «¡Parecía Mafalda! En serio. Mi pelo se esponjaba, el frizz era descontrolado… y yo terminaba amarrándomelo.» | Hook de humor e identificación | Amiga par |
+| 1 🎣 | MAFALDA | «Parecía Mafalda. Mi frizz era terrible, se me esponjaba demasiado y terminaba amarrándome el pelo.» | Hook de humor e identificación | Amiga par |
 | 2 | QUIÉN | «Hola, soy Pao y estoy detrás de TRRIBÚ.» | Presentación, ya ganada la atención | Hermana mayor |
 | 3 | EL CAMBIO | «Con los años empezamos a cambiar, y nuestro pelo también cambia. Pucha, al mío le pasó de todo.» | Puente al tema de marca | Hermana mayor |
 | 4 | LA LISTA | «Se me enredaba muchísimo. Se empezó a adelgazar, se puso más débil, más frágil. Estaba súper seco, sin brillo.» | Identificación por síntomas (son 6 de los 7 síntomas de producto) | Amiga par |
@@ -73,8 +75,8 @@ El problema del material de Carla no fue la actuación, fue que todo se grabó c
 
 ```
 CLIP 1  🎣 (x3: risa / confesión / carácter) — plano medio y cercano
-  ¡Parecía Mafalda! En serio. Mi pelo se esponjaba, el frizz era descontrolado…
-  y yo terminaba amarrándomelo.                       [gesto: tocarse el moño]
+  Parecía Mafalda. Mi frizz era terrible, se me esponjaba demasiado
+  y terminaba amarrándome el pelo.                    [gesto: tocarse el moño]
 
 CLIP 2  Hola, soy Pao y estoy detrás de TRRIBÚ.
 
