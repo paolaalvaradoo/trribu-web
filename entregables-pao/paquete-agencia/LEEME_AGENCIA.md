@@ -4,9 +4,9 @@ Qué hay que hacer: sobre el video que entrega Pao (ya pasado por CapCut, **sin 
 
 ## 1. Logo
 
-**El oficial es el wordmark fino** (`logo/TRRIBU_wordmark_*.svg` y `.png`). Es el que usa la web de TRRIBÚ en cabecera, pie y tarjetas, y el que aparece en las tarjetas finales del video. Viene en tinta (#191813), blanco, crema y acento. Vector SVG más PNG a 2000 px.
+**El logo oficial es el grueso** (`logo/TRRIBU_logo_*.svg` y `.png`): letras pesadas con las dos R entrelazadas y el acento de la Ú recortado. Es el que Pao confirmó el 16 dic 2026 y el que aparece en la sobreimpresión y en las tarjetas finales del video. Viene en tinta (#191813), blanco, crema (#FBF9F5), acento (#BB7B73) y vino (#7A2230). Vector SVG más PNG a 2000 px (tinta y blanco).
 
-En `logo/version-llamada/` va otra versión, más gruesa y color vino, que aparece en una página de prueba de la web. **No usarla en el video** salvo indicación de Pao.
+En `logo/version-web-fina/` va la versión fina que usa hoy la web en cabecera y pie. **No usarla en el video.** Las piezas gráficas entregadas antes de esta fecha llevaban la fina; las de `graficos/` ya están actualizadas con el grueso.
 
 Siempre se escribe **TRRIBÚ**, con tilde y en mayúsculas. Nunca «Tribu», «Tribú» ni «Trribu».
 
@@ -19,7 +19,7 @@ Listos para superponer, en 1080 px de ancho, fondo transparente:
 | 01_titular | «¿Tu pelo también *está cambiando*?» | Durante el gancho (0–6.3 s) | Borde superior a 300 px |
 | 02_id | Pastilla «Pao · CREADORA DE TRRIBÚ» | 6.5–13.4 s | Abajo-izquierda, base a 1190 px |
 | 03_sobreimpresion 40·50·60 | Números grandes | Cuando dice «40, de 50, de 60» (26.8–29.8 s) | Borde superior a 300 px |
-| 04_sobreimpresion TRRIBÚ | Wordmark + «Para el pelo que está cambiando.» | «Por eso creé TRRIBÚ» (34.0–36.6 s) | Borde superior a 300 px |
+| 04_sobreimpresion TRRIBÚ | Logo + «Para el pelo que está cambiando.» | «Por eso creé TRRIBÚ» (34.0–36.6 s) | Borde superior a 300 px |
 | 05 y 06 tarjetas finales | Fondo tinta, 1080×1920 | Después de la voz | Fundido de 0.4 s desde el video; 2.4 s la primera, 2.5 s la segunda, fundido de 0.5 s entre ellas |
 | tarjetas-finales.mp4 | Las dos tarjetas ya montadas, 4.9 s | Igual | Se puede pegar directo |
 
