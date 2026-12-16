@@ -22,18 +22,18 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 |---|---|---|---|---|
 | 1 🎣 | MAFALDA | «Parecía Mafalda. Mi frizz era terrible, se me esponjaba muchísimo y al final terminaba amarrándomelo.» | Hook de humor e identificación | Amiga par |
 | 2 | QUIÉN | «Hola, soy Pao y estoy detrás de TRRIBÚ.» | Presentación, ya ganada la atención | Hermana mayor |
-| 3 | EL CAMBIO | «Con los años empezamos a cambiar y nuestro pelo también cambia. Y a mí me pasó de todo.» | Puente al tema de marca | Hermana mayor |
-| 4 | LA LISTA | «Mi pelo empezó a adelgazar, se volvió muy débil y eso hacía que se me enredara y que se me rompiera. Lo veía súper seco y sin brillo.» | Identificación por síntomas | Amiga par |
+| 3 | EL CAMBIO | «Con los años nuestro pelo también cambia. Y a mí me pasó de todo.» | Puente al tema de marca | Hermana mayor |
+| 4 | LA LISTA | «Mi pelo empezó a adelgazar y se volvió muy débil. Y eso hacía que se me enredara y que se me rompiera. Lo veía además súper seco y sin brillo. Y encima me empezaron a salir más ondas.» | Identificación por síntomas | Amiga par |
 | 5 🎣 | NO ME GUSTABA | «La verdad, llegó un punto en que mi pelo no me gustaba. Por eso terminaba amarrándomelo.» | Confesión. Hook alternativo emocional | Amiga par |
-| 6 | LA REVELACIÓN | «Hasta que me puse a investigar. Y entendí que los cambios hormonales podían estar afectando mi pelo.» | Giro de la historia. Educación sin tecnicismo | Especialista |
+| 6 | LA REVELACIÓN | «Hasta que me puse a investigar y entendí que los cambios hormonales podían estar afectando mi pelo.» | Giro de la historia. Educación sin tecnicismo | Especialista |
 | 7 🎣 | NO IBA A DEJAR | «Y también había cosas que yo no quería dejar de hacerme, como pintarme las canas y hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
-| 8 | EL CAJÓN | «Probé un montón de productos y un montón de marcas. Uno para esto, otro para esto.» | Frustración compartida (Buyer B) | Amiga par |
-| 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
+| 8 | EL CAJÓN | «Probé un montón de productos y un montón de marcas. Uno para esto, otro para lo otro.» | Frustración compartida (Buyer B) | Amiga par |
+| 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad estaba en emergencia. Necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
 | 10 | NO EXISTÍA | «Y eso no lo encontraba en ningún lado.» | Puente de cuatro palabras al nacimiento | Hermana mayor |
-| 11 | NACIMIENTO | «Así nació TRRIBÚ. Para nuestro pelo. Para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
+| 11 | NACIMIENTO | «Así nació TRRIBÚ. Para nuestro pelo, para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
 | 12 | CTA ORGÁNICO | «Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.» | Conversación | Amiga par |
 | 13 | CTA ADS | «Síguenos. Esto recién comienza.» | Seguidores | Mujer poderosa |
-| 14 | DESPEDIDA | «¡Nos vemos en la TRRIBÚ!» | Firma | Amiga par |
+| 14 | DESPEDIDA | «Nos vemos en la TRRIBÚ.» | Firma | Amiga par |
 
 Notas de marca aplicadas:
 - Se quitó «otro para fortalecer mi pelo» y «para la hidratación»: nombrar beneficios abre la puerta a leerlo como promesa de TRRIBÚ. «Uno para esto, otro para lo otro» cuenta lo mismo.
@@ -80,37 +80,38 @@ CLIP 1  🎣 (x3: risa / confesión / carácter) — plano medio y cercano
 
 CLIP 2  Hola, soy Pao y estoy detrás de TRRIBÚ.
 
-CLIP 3  Con los años empezamos a cambiar y nuestro pelo también cambia.
-        Y a mí me pasó de todo.
+CLIP 3  Con los años nuestro pelo también cambia. Y a mí me pasó de todo.
 
-CLIP 4  Mi pelo empezó a adelgazar, se volvió muy débil y eso hacía que se me
-        enredara y que se me rompiera. Lo veía súper seco y sin brillo.
+CLIP 4  Mi pelo empezó a adelgazar y se volvió muy débil. Y eso hacía que se me
+        enredara y que se me rompiera. Lo veía además súper seco y sin brillo.
+        Y encima me empezaron a salir más ondas.
                                                       [ritmo: una cosa por respiro]
 
 CLIP 5  🎣 (x3) La verdad, llegó un punto en que mi pelo no me gustaba.
         Por eso terminaba amarrándomelo.
 
-CLIP 6  Hasta que me puse a investigar. Y entendí que los cambios hormonales
+CLIP 6  Hasta que me puse a investigar y entendí que los cambios hormonales
         podían estar afectando mi pelo.
 
 CLIP 7  🎣 (x3) Y también había cosas que yo no quería dejar de hacerme,
         como pintarme las canas y hacerme mis mechas.  [sonrisa cómplice]
 
 CLIP 8  Probé un montón de productos y un montón de marcas.
-        Uno para esto, otro para esto.
+        Uno para esto, otro para lo otro.
 
-CLIP 9  🎣 (x3) Pero mi pelo en realidad necesitaba todo a la vez.
+CLIP 9  🎣 (x3) Pero mi pelo en realidad estaba en emergencia.
+        Necesitaba todo a la vez.
                                                       [gesto: abrir las manos]
 
 CLIP 10 Y eso no lo encontraba en ningún lado.
 
-CLIP 11 Así nació TRRIBÚ. Para nuestro pelo. Para el pelo que está cambiando.
+CLIP 11 Así nació TRRIBÚ. Para nuestro pelo, para el pelo que está cambiando.
 
 CLIP 12 Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.
 
 CLIP 13 Síguenos. Esto recién comienza.
 
-CLIP 14 ¡Nos vemos en la TRRIBÚ!
+CLIP 14 Nos vemos en la TRRIBÚ.
 
 SEGURIDAD  5 s sonrisa en silencio · 5 s soltarse el pelo · 5 s amarrárselo
 ```
