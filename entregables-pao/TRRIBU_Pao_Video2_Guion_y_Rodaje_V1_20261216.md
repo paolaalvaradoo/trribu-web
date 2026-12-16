@@ -20,7 +20,8 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 
 | # | Clip | Texto | Función | Voz |
 |---|---|---|---|---|
-| 1 🎣 | MAFALDA | «Parecía Mafalda. Mi frizz era terrible, se me esponjaba muchísimo y al final terminaba amarrándomelo.» | Hook de humor e identificación | Amiga par |
+| 1A 🎣 | EMERGENCIA | «Mi pelo estaba en emergencia. Mi frizz era terrible, se me esponjaba muchísimo y al final terminaba amarrándomelo.» | Hook directo: problema en 4 palabras. Preferido para el anuncio | Amiga par |
+| 1B 🎣 | MAFALDA | «Parecía Mafalda. Mi frizz era terrible, se me esponjaba muchísimo y al final terminaba amarrándomelo.» | Hook de humor e identificación. Preferido para el orgánico. Se graba también: es una toma más | Amiga par |
 | 2 | QUIÉN | «Hola, soy Pao y estoy detrás de TRRIBÚ.» | Presentación, ya ganada la atención | Hermana mayor |
 | 3 | EL CAMBIO | «Con los años nuestro pelo también cambia. Y a mí me pasó de todo.» | Puente al tema de marca | Hermana mayor |
 | 4 | LA LISTA | «Mi pelo empezó a adelgazar y se volvió muy débil. Y eso hacía que se me enredara y que se me rompiera. Lo veía además súper seco y sin brillo. Y encima me empezaron a salir más ondas.» | Identificación por síntomas | Amiga par |
@@ -28,7 +29,7 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 | ~~6~~ | ~~LA REVELACIÓN~~ | Fuera: Pao lo quitó por extenso (16 dic). Lo hormonal queda para otra pieza. | — | — |
 | 7 🎣 | NO IBA A DEJAR | «Eso sí, había cosas que yo no quería dejar de hacerme, como pintarme las canas y hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
 | 8 | EL CAJÓN | «Probé un montón de productos y un montón de marcas. Uno para esto, otro para lo otro.» | Frustración compartida (Buyer B) | Amiga par |
-| 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad estaba en emergencia. Necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
+| 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad necesitaba todo a la vez.» (Si se abrió con 1B Mafalda, se puede decir «Pero mi pelo estaba en emergencia. Necesitaba todo a la vez.») | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
 | 10 | NO EXISTÍA | «Y eso no lo encontraba en ningún lado.» | Puente de cuatro palabras al nacimiento | Hermana mayor |
 | 11 | NACIMIENTO | «Así nació TRRIBÚ. Para nuestro pelo, para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
 | 12 | CTA ORGÁNICO | «Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.» | Conversación | Amiga par |
@@ -74,9 +75,13 @@ El problema del material de Carla no fue la actuación, fue que todo se grabó c
 ## 5. Guion de rodaje listo para imprimir
 
 ```
-CLIP 1  🎣 (x3: risa / confesión / carácter) — plano medio y cercano
+CLIP 1A 🎣 (x3: urgencia / confesión / carácter) — plano medio y cercano
+  Mi pelo estaba en emergencia. Mi frizz era terrible, se me esponjaba
+  muchísimo y al final terminaba amarrándomelo.       [gesto: tocarse el moño]
+
+CLIP 1B 🎣 (x2: risa / confesión) — mismo plano
   Parecía Mafalda. Mi frizz era terrible, se me esponjaba muchísimo
-  y al final terminaba amarrándomelo.                 [gesto: tocarse el moño]
+  y al final terminaba amarrándomelo.
 
 CLIP 2  Hola, soy Pao y estoy detrás de TRRIBÚ.
 
@@ -96,8 +101,8 @@ CLIP 7  🎣 (x3) Eso sí, había cosas que yo no quería dejar de hacerme,
 CLIP 8  Probé un montón de productos y un montón de marcas.
         Uno para esto, otro para lo otro.
 
-CLIP 9  🎣 (x3) Pero mi pelo en realidad estaba en emergencia.
-        Necesitaba todo a la vez.
+CLIP 9  🎣 (x3) Pero mi pelo en realidad necesitaba todo a la vez.
+        (con apertura Mafalda: «Pero mi pelo estaba en emergencia. Necesitaba todo a la vez.»)
                                                       [gesto: abrir las manos]
 
 CLIP 10 Y eso no lo encontraba en ningún lado.
