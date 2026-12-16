@@ -1,6 +1,6 @@
 # TRRIBÚ · Video 2 · Pao, la fundadora · Guion por clips y método de rodaje
 
-_Revisión 16 dic 2026: clip 1 reescrito con las palabras de Pao._
+_Revisión 16 dic 2026: clips 1 y 10 reescritos con las palabras de Pao._
 
 ## 1. Diagnóstico del guion original
 
@@ -29,7 +29,7 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 | 7 🎣 | NO IBA A DEJAR | «Y había cosas que yo no iba a dejar de hacerme: pintarme las canas, hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
 | 8 | EL CAJÓN | «Probé un montón de productos de muchísimas marcas. Uno para esto, otro para lo otro.» | Frustración compartida (Buyer B) | Amiga par |
 | 9 🎣 | TODO A LA VEZ | «Pero mi pelo necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
-| 10 | EL DESEO | «Eso era lo que yo quería: una marca que pensara en mí, en nosotras, y en lo que nuestro pelo necesita ahora.» | Deseo convertido en propósito | Hermana mayor |
+| 10 | LA BÚSQUEDA | «Yo buscaba una marca que pensara en nosotras, en lo que nuestro pelo necesita ahora. Y no la encontraba.» | Necesidad no resuelta; puente al nacimiento | Hermana mayor |
 | 11 | NACIMIENTO | «Y así nació TRRIBÚ. Para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
 | 12 | CTA ORGÁNICO | «Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.» | Conversación | Amiga par |
 | 13 | CTA ADS | «Síguenos. Esto recién comienza.» | Seguidores | Mujer poderosa |
@@ -99,8 +99,8 @@ CLIP 8  Probé un montón de productos de muchísimas marcas.
 
 CLIP 9  🎣 (x3) Pero mi pelo necesitaba todo a la vez.  [gesto: abrir las manos]
 
-CLIP 10 Eso era lo que yo quería: una marca que pensara en mí, en nosotras,
-        y en lo que nuestro pelo necesita ahora.
+CLIP 10 Yo buscaba una marca que pensara en nosotras, en lo que nuestro pelo
+        necesita ahora. Y no la encontraba.
 
 CLIP 11 Y así nació TRRIBÚ. Para el pelo que está cambiando.
 
