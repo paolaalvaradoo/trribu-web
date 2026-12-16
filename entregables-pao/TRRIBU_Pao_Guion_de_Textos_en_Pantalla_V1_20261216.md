@@ -18,8 +18,8 @@ Las que se aplican en todo lo que sigue. Si la agencia hace los textos, estas so
 
 | Elemento | Especificación |
 |---|---|
-| Subtítulos | **Jost Medium, 72 px** (sobre lienzo de 1920 de alto). Máximo **2 líneas**, máximo **22 caracteres por línea**. Blanco con borde oscuro 3 px y sombra suave, **o** caja semitransparente color tinta (#191813 al 60 %) con esquinas redondeadas. Centrados, base a **430 px del borde inferior**. |
-| Palabras clave en subtítulos | Color acento #BB7B73 (rosa TRRIBÚ) dentro de la frase. Una o dos palabras por frase, no más. |
+| Subtítulos | **Jost Medium, 72 px** (sobre lienzo de 1920 de alto). Máximo **2 líneas**, máximo **22 caracteres por línea**. Blanco sobre banda oscura translúcida (negro al 45 %). Se probó sin banda, solo con borde, y sobre vestidos estampados y piel no se leía. Centrados, base a **430 px del borde inferior**. |
+| Palabras clave en subtítulos | Dorado claro #F2D9A6 dentro de la frase. Una o dos palabras por frase, no más. (El acento #BB7B73 se reserva para titulares sobre tarjeta crema: sobre el video se pierde.) |
 | Sobreimpresiones (textos grandes de apoyo) | **Playfair Display Italic 96–110 px** para la frase, **Jost Medium 72–80 px** para la palabra destacada. Sobre tarjeta crema (#FBF9F5 al 90 %) con esquinas redondeadas, o directo sobre el video si el fondo es oscuro. Máximo **3 por anuncio**. |
 | Titular inicial | Arriba, con el borde superior a **300 px**, nunca más arriba (ahí van los íconos de Meta). |
 | ID de persona | Pastilla crema con «Pao» en Playfair Italic 46 px y «CREADORA DE TRRIBÚ» en Jost Medium 27 px con espaciado amplio. Base a **1190 px**. |

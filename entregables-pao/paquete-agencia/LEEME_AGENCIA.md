@@ -29,8 +29,8 @@ Los tiempos son del archivo limpio V3 de 36.6 s. Si Pao entrega otro corte, los 
 
 - Fuente **Jost Medium** (en `fuentes/`), **72 px** sobre lienzo de 1920 de alto.
 - Máximo **2 líneas** y **22 caracteres por línea**. El público tiene 40+ y ve el celular sin lentes.
-- Blanco, borde tinta de 3 px, sombra suave. Centrados, base a **430 px del borde inferior**.
-- Una o dos palabras clave por frase en color acento **#BB7B73** (ver guion).
+- Blanco sobre **banda oscura translúcida** (negro al 45 %, 14 px de margen alrededor del texto). Centrados, base a **430 px del borde inferior**. Pao lo revisó el 16 dic: sin banda, el texto se perdía sobre el vestido y la piel.
+- Una o dos palabras clave por frase en **dorado claro #F2D9A6** (ver guion). No usar el acento #BB7B73 en subtítulos: sobre el video no se lee.
 - Cambian con la frase hablada, nunca más rápido que cada 1.2 s.
 - Sin subtítulos automáticos de CapCut o similares: usar el texto del guion tal cual, con tildes y signos de apertura.
 
