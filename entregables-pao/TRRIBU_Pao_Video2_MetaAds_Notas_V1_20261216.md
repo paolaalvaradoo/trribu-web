@@ -6,19 +6,16 @@ Fuente: bruto `IMG_7699.mp4` (720×1280, 30 fps, 83.9 s). Sin regrabar, sin voz 
 
 | Archivo | Qué es | Duración |
 |---|---|---|
-| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V1_20261216.mp4` | **Anuncio principal.** Titular, subtítulos, ID, música, tarjeta de cierre. Voz termina en «Por eso creé TRRIBÚ.» | 31.9 s |
-| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V1_20261216.mp4` | Misma edición sin textos, sin música, sin gráficos (para cambiar música o subtitular en otra herramienta) | 27.4 s |
-| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V1_cierre-nosotras_20261216.mp4` | Variante con el cierre completo «Por eso creé TRRIBÚ para nosotras.» Ver nota abajo antes de usarla. | 33.1 s |
-| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V1_cierre-nosotras_20261216.mp4` | Versión limpia de la variante | 28.6 s |
+| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V1_20261216.mp4` | **Anuncio V1.** Gancho corto «Con los años empezamos a cambiar, ¿sí o no?…». Cierre «Por eso creé TRRIBÚ para nosotras.» (toma IMG_7697). | 32.9 s |
+| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V1_20261216.mp4` | V1 sin textos, música ni gráficos | 28.3 s |
+| `TRRIBU_Pao_Fundadora_MetaAds_FINAL_V2-hook-bien-mal_20261216.mp4` | **Anuncio V2.** Gancho largo en plano cercano «…algunas cosas para bien, otras cosas para mal, ¿sí o no?…» (toma IMG_7689). Resto igual a V1. | 35.9 s |
+| `TRRIBU_Pao_Fundadora_MetaAds_LIMPIO_V2-hook-bien-mal_20261216.mp4` | V2 sin textos, música ni gráficos | 31.4 s |
 
-Especificaciones: 1080×1920 (9:16), H.264 High 4.0, AAC 192 kbps, −14.5 LUFS, pico −1.5 dBTP. Zonas seguras de Meta respetadas (titular desde y=300, subtítulos sobre y=1490).
+Especificaciones: 1080×1920 (9:16), H.264 High 4.0, AAC 192 kbps, −14.5 LUFS (V1) / −14.3 LUFS (V2), pico −1.5 dBTP. Zonas seguras de Meta respetadas (titular desde y=300, subtítulos sobre y=1490).
 
-## Por qué el principal termina en «Por eso creé TRRIBÚ.»
+## El cierre «para nosotras»
 
-En el bruto la última palabra suena como **«nosotros»** en los tres reconocedores de voz que usé (dos modelos distintos, tres pasadas). No puedo confirmarlo de oído, pero si es así la frase contradice el posicionamiento de la marca («Creada para nosotras»). Por eso:
-
-- El **principal** corta la voz en «Por eso creé TRRIBÚ.» y la tarjeta de cierre completa la idea en pantalla: «Creada para nosotras. Las chicas de 40+.»
-- La **variante** mantiene «para nosotras» en voz y subtítulo. **Escúchala antes de pautarla.** Si dijiste «nosotras», úsala sin problema: es el cierre más cálido. Si dijiste «nosotros», descártala.
+En la toma publicada (IMG_7699) la última vocal de «nosotr_s» es ambigua para los reconocedores de voz. Al revisar las 22 tomas, en IMG_7697 (mismo encuadre, misma sesión) los dos modelos coinciden en **«nosotras»**, con silencio limpio antes y después. Ese es el cierre que llevan V1 y V2, verificado por reconocimiento de voz sobre el archivo final: «Por eso creé TRRIBÚ para nosotras.»
 
 ## Estructura (orden en el anuncio ≠ orden del bruto)
 
@@ -29,8 +26,10 @@ En el bruto la última palabra suena como **«nosotros»** en los tres reconoced
 | 3 | Deseo a | «A mí me hubiera encantado encontrar una marca que entendiera mi pelo,» | 59.60–63.98 | 14.3–18.7 |
 | 4 | Deseo b | «y que me acompañara en esta etapa de mi vida.» | 66.04–69.05 | 18.7–21.7 |
 | 5 | Identificación | «Creo que no soy la única que está buscando algo parecido.» | 72.10–76.00 | 21.7–25.6 |
-| 6 | Cierre | «Por eso creé TRRIBÚ.» (variante: «… para nosotras.») | 76.14–77.95 (79.10) | 25.6–27.4 (28.6) |
-| 7 | Tarjetas de marca | TRRIBÚ · Marca peruana de cuidado capilar · Creada para nosotras. Las chicas de 40+. → Para el pelo que está cambiando. · Síguenos. Esto recién comienza. | — | 27.0–31.9 |
+| 6 | Cierre | «Por eso creé TRRIBÚ para nosotras.» | **IMG_7697** 75.20–77.95 | 25.6–28.3 |
+| 7 | Tarjetas de marca | TRRIBÚ · Marca peruana de cuidado capilar · Creada para nosotras. Las chicas de 40+. → Para el pelo que está cambiando. · Síguenos. Esto recién comienza. | — | 27.9–32.9 |
+
+**V2**: el bloque 1 se reemplaza por IMG_7689 38.74–47.75 (9.0 s): «Con los años empezamos a cambiar: algunas cosas para bien, otras cosas para mal, ¿sí o no? Y nuestro pelo, ojo, también cambia.» Plano cercano; el corte al plano medio del bloque 2 funciona como cambio de plano. Todo lo demás es idéntico.
 
 Qué quedó fuera y por qué:
 - «Hola, hola, soy Pao y estoy detrás de TRRIBÚ. Les prometí que…» (15.9–27.9): presentación y referencia al video anterior. En un anuncio nadie sabe qué prometiste; la ID «Pao · creadora de TRRIBÚ» lo resuelve en 5 s.
@@ -55,9 +54,14 @@ Qué quedó fuera y por qué:
 > Creé TRRIBÚ pensando en mi tribu: en ti, en mí, en las chicas de 40, de 50, de 60 y más.
 > A mí me hubiera encantado encontrar una marca que entendiera mi pelo y que me acompañara en esta etapa de mi vida.
 > Creo que no soy la única que está buscando algo parecido.
-> Por eso creé TRRIBÚ.
+> Por eso creé TRRIBÚ para nosotras.
 
 Verificada por reconocimiento de voz sobre el archivo limpio: coincide palabra por palabra.
+
+## V1 o V2
+
+- **V1** (gancho corto, 32.9 s): más directo, entra antes al «creé TRRIBÚ».
+- **V2** (gancho largo, 35.9 s): «algunas cosas para bien, otras para mal» es más humano y más tuyo; el plano cercano al inicio retiene mejor en el feed. **Recomiendo arrancar con V2 y V1 como prueba A/B.**
 
 ## Cómo pautarlo junto a Carla
 
