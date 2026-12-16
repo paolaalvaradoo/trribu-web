@@ -1,6 +1,6 @@
 # TRRIBÚ · Video 2 · Pao, la fundadora · Guion por clips y método de rodaje
 
-_Revisión 16 dic 2026: clips 1 y 3 a 11 reescritos con las palabras de Pao. Dos puentes agregados para el hilo: «Hasta que me puse a investigar» (clip 6) y «Y eso no lo encontraba en ningún lado» (clip 10). Fuera de guion por regla de marca: «encontraba más pelo en la ducha» (habla de caída)._
+_Revisión 16 dic 2026: clips 1 y 3 a 11 reescritos con las palabras de Pao. Clip 6 (cambios hormonales) eliminado por Pao. Puente agregado para el hilo: «Y eso no lo encontraba en ningún lado» (clip 10). Fuera de guion por regla de marca: «encontraba más pelo en la ducha» (habla de caída)._
 
 ## 1. Diagnóstico del guion original
 
@@ -25,8 +25,8 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 | 3 | EL CAMBIO | «Con los años nuestro pelo también cambia. Y a mí me pasó de todo.» | Puente al tema de marca | Hermana mayor |
 | 4 | LA LISTA | «Mi pelo empezó a adelgazar y se volvió muy débil. Y eso hacía que se me enredara y que se me rompiera. Lo veía además súper seco y sin brillo. Y encima me empezaron a salir más ondas.» | Identificación por síntomas | Amiga par |
 | 5 🎣 | NO ME GUSTABA | «La verdad, llegó un punto en que mi pelo no me gustaba. Por eso terminaba amarrándomelo.» | Confesión. Hook alternativo emocional | Amiga par |
-| 6 | LA REVELACIÓN | «Hasta que me puse a investigar y entendí que los cambios hormonales podían estar afectando mi pelo.» | Giro de la historia. Educación sin tecnicismo | Especialista |
-| 7 🎣 | NO IBA A DEJAR | «Y también había cosas que yo no quería dejar de hacerme, como pintarme las canas y hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
+| ~~6~~ | ~~LA REVELACIÓN~~ | Fuera: Pao lo quitó por extenso (16 dic). Lo hormonal queda para otra pieza. | — | — |
+| 7 🎣 | NO IBA A DEJAR | «Eso sí, había cosas que yo no quería dejar de hacerme, como pintarme las canas y hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
 | 8 | EL CAJÓN | «Probé un montón de productos y un montón de marcas. Uno para esto, otro para lo otro.» | Frustración compartida (Buyer B) | Amiga par |
 | 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad estaba en emergencia. Necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
 | 10 | NO EXISTÍA | «Y eso no lo encontraba en ningún lado.» | Puente de cuatro palabras al nacimiento | Hermana mayor |
@@ -90,10 +90,7 @@ CLIP 4  Mi pelo empezó a adelgazar y se volvió muy débil. Y eso hacía que se
 CLIP 5  🎣 (x3) La verdad, llegó un punto en que mi pelo no me gustaba.
         Por eso terminaba amarrándomelo.
 
-CLIP 6  Hasta que me puse a investigar y entendí que los cambios hormonales
-        podían estar afectando mi pelo.
-
-CLIP 7  🎣 (x3) Y también había cosas que yo no quería dejar de hacerme,
+CLIP 7  🎣 (x3) Eso sí, había cosas que yo no quería dejar de hacerme,
         como pintarme las canas y hacerme mis mechas.  [sonrisa cómplice]
 
 CLIP 8  Probé un montón de productos y un montón de marcas.
