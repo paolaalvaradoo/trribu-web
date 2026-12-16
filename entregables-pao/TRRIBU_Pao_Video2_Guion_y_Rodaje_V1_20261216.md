@@ -1,6 +1,6 @@
 # TRRIBÚ · Video 2 · Pao, la fundadora · Guion por clips y método de rodaje
 
-_Revisión 16 dic 2026: clips 1 y 10 reescritos con las palabras de Pao._
+_Revisión 16 dic 2026: clips 1 y 3 a 11 reescritos con las palabras de Pao. Dos puentes agregados para el hilo: «Hasta que me puse a investigar» (clip 6) y «Y eso no lo encontraba en ningún lado» (clip 10). Fuera de guion por regla de marca: «encontraba más pelo en la ducha» (habla de caída)._
 
 ## 1. Diagnóstico del guion original
 
@@ -22,22 +22,22 @@ Cada bloque es un clip independiente. Los marcados con 🎣 son candidatos a hoo
 |---|---|---|---|---|
 | 1 🎣 | MAFALDA | «Parecía Mafalda. Mi frizz era terrible, se me esponjaba muchísimo y al final terminaba amarrándomelo.» | Hook de humor e identificación | Amiga par |
 | 2 | QUIÉN | «Hola, soy Pao y estoy detrás de TRRIBÚ.» | Presentación, ya ganada la atención | Hermana mayor |
-| 3 | EL CAMBIO | «Con los años empezamos a cambiar, y nuestro pelo también cambia. Pucha, al mío le pasó de todo.» | Puente al tema de marca | Hermana mayor |
-| 4 | LA LISTA | «Se me enredaba muchísimo. Se empezó a adelgazar, se puso más débil, más frágil. Estaba súper seco, sin brillo.» | Identificación por síntomas (son 6 de los 7 síntomas de producto) | Amiga par |
-| 5 🎣 | NO ME GUSTABA | «La verdad, mi pelo no me gustaba. Por eso me lo amarraba.» | Confesión. Hook alternativo emocional | Amiga par |
-| 6 | LA REVELACIÓN | «Y cuando empecé a investigar, entendí que los cambios hormonales también podían estar afectando mi pelo.» | Educación sin tecnicismo | Especialista |
-| 7 🎣 | NO IBA A DEJAR | «Y había cosas que yo no iba a dejar de hacerme: pintarme las canas, hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
-| 8 | EL CAJÓN | «Probé un montón de productos de muchísimas marcas. Uno para esto, otro para lo otro.» | Frustración compartida (Buyer B) | Amiga par |
-| 9 🎣 | TODO A LA VEZ | «Pero mi pelo necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
-| 10 | LA BÚSQUEDA | «Yo buscaba una marca que pensara en nosotras, en lo que nuestro pelo necesita ahora. Y no la encontraba.» | Necesidad no resuelta; puente al nacimiento | Hermana mayor |
-| 11 | NACIMIENTO | «Y así nació TRRIBÚ. Para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
+| 3 | EL CAMBIO | «Con los años empezamos a cambiar y nuestro pelo también cambia. Y a mí me pasó de todo.» | Puente al tema de marca | Hermana mayor |
+| 4 | LA LISTA | «Mi pelo empezó a adelgazar, se volvió muy débil y eso hacía que se me enredara y que se me rompiera. Lo veía súper seco y sin brillo.» | Identificación por síntomas | Amiga par |
+| 5 🎣 | NO ME GUSTABA | «La verdad, llegó un punto en que mi pelo no me gustaba. Por eso terminaba amarrándomelo.» | Confesión. Hook alternativo emocional | Amiga par |
+| 6 | LA REVELACIÓN | «Hasta que me puse a investigar. Y entendí que los cambios hormonales podían estar afectando mi pelo.» | Giro de la historia. Educación sin tecnicismo | Especialista |
+| 7 🎣 | NO IBA A DEJAR | «Y también había cosas que yo no quería dejar de hacerme, como pintarme las canas y hacerme mis mechas.» | Defensa de derechos. Hook alternativo de carácter | Mujer poderosa |
+| 8 | EL CAJÓN | «Probé un montón de productos y un montón de marcas. Uno para esto, otro para esto.» | Frustración compartida (Buyer B) | Amiga par |
+| 9 🎣 | TODO A LA VEZ | «Pero mi pelo en realidad necesitaba todo a la vez.» | Insight de marca. Hook alternativo de inteligencia | Especialista + poderosa |
+| 10 | NO EXISTÍA | «Y eso no lo encontraba en ningún lado.» | Puente de cuatro palabras al nacimiento | Hermana mayor |
+| 11 | NACIMIENTO | «Así nació TRRIBÚ. Para nuestro pelo. Para el pelo que está cambiando.» | Marca + tagline oficial | Todas |
 | 12 | CTA ORGÁNICO | «Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.» | Conversación | Amiga par |
 | 13 | CTA ADS | «Síguenos. Esto recién comienza.» | Seguidores | Mujer poderosa |
 | 14 | DESPEDIDA | «¡Nos vemos en la TRRIBÚ!» | Firma | Amiga par |
 
 Notas de marca aplicadas:
 - Se quitó «otro para fortalecer mi pelo» y «para la hidratación»: nombrar beneficios abre la puerta a leerlo como promesa de TRRIBÚ. «Uno para esto, otro para lo otro» cuenta lo mismo.
-- «Se empezó a adelgazar» se queda porque habla de la hebra, no de cantidad de pelo. Nunca decir «se me caía» ni «tenía menos pelo».
+- «Empezó a adelgazar» y «se me rompiera» se quedan porque hablan de la hebra, no de cantidad de pelo. Nunca decir «se me caía», «tenía menos pelo» ni «encontraba más pelo en la ducha».
 - «Cambios hormonales» se mantiene como descubrimiento personal («entendí que… podían estar afectando»), nunca como afirmación médica ni como promesa de equilibrio. Es la dosis justa de revelación para la Buyer A.
 - Tagline exacto: «Para el pelo que está cambiando.»
 
@@ -80,29 +80,31 @@ CLIP 1  🎣 (x3: risa / confesión / carácter) — plano medio y cercano
 
 CLIP 2  Hola, soy Pao y estoy detrás de TRRIBÚ.
 
-CLIP 3  Con los años empezamos a cambiar, y nuestro pelo también cambia.
-        Pucha, al mío le pasó de todo.
+CLIP 3  Con los años empezamos a cambiar y nuestro pelo también cambia.
+        Y a mí me pasó de todo.
 
-CLIP 4  Se me enredaba muchísimo. Se empezó a adelgazar, se puso más débil,
-        más frágil. Estaba súper seco, sin brillo.    [ritmo: una cosa por respiro]
+CLIP 4  Mi pelo empezó a adelgazar, se volvió muy débil y eso hacía que se me
+        enredara y que se me rompiera. Lo veía súper seco y sin brillo.
+                                                      [ritmo: una cosa por respiro]
 
-CLIP 5  🎣 (x3) La verdad, mi pelo no me gustaba. Por eso me lo amarraba.
+CLIP 5  🎣 (x3) La verdad, llegó un punto en que mi pelo no me gustaba.
+        Por eso terminaba amarrándomelo.
 
-CLIP 6  Y cuando empecé a investigar, entendí que los cambios hormonales
-        también podían estar afectando mi pelo.
+CLIP 6  Hasta que me puse a investigar. Y entendí que los cambios hormonales
+        podían estar afectando mi pelo.
 
-CLIP 7  🎣 (x3) Y había cosas que yo no iba a dejar de hacerme:
-        pintarme las canas, hacerme mis mechas.        [sonrisa cómplice]
+CLIP 7  🎣 (x3) Y también había cosas que yo no quería dejar de hacerme,
+        como pintarme las canas y hacerme mis mechas.  [sonrisa cómplice]
 
-CLIP 8  Probé un montón de productos de muchísimas marcas.
-        Uno para esto, otro para lo otro.
+CLIP 8  Probé un montón de productos y un montón de marcas.
+        Uno para esto, otro para esto.
 
-CLIP 9  🎣 (x3) Pero mi pelo necesitaba todo a la vez.  [gesto: abrir las manos]
+CLIP 9  🎣 (x3) Pero mi pelo en realidad necesitaba todo a la vez.
+                                                      [gesto: abrir las manos]
 
-CLIP 10 Yo buscaba una marca que pensara en nosotras, en lo que nuestro pelo
-        necesita ahora. Y no la encontraba.
+CLIP 10 Y eso no lo encontraba en ningún lado.
 
-CLIP 11 Y así nació TRRIBÚ. Para el pelo que está cambiando.
+CLIP 11 Así nació TRRIBÚ. Para nuestro pelo. Para el pelo que está cambiando.
 
 CLIP 12 Chicas, cuéntenme: ¿qué cambios han notado en su pelo? Las leo.
 
