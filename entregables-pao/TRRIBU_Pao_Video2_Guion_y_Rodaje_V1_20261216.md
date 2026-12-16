@@ -110,3 +110,50 @@ CLIP 14 ¡Nos vemos en la TRRIBÚ!
 
 SEGURIDAD  5 s sonrisa en silencio · 5 s soltarse el pelo · 5 s amarrárselo
 ```
+
+## 6. Locaciones y plan del día
+
+Regla: cada locación aporta un clip que ahí tiene sentido. No se cambia de lugar por cambiar. Un solo celular (cámara frontal, 4K o 1080p a 30 fps), trípode o aro de luz con soporte, Pao sola.
+
+| Locación | Clips | Por qué ahí | Luz |
+|---|---|---|---|
+| **1. Auto estacionado**, celular en el soporte del parabrisas | 1 Mafalda · 5 No me gustaba | Locación clásica de la confesión en UGC: íntima, luz natural de todos lados. Pelo suelto y revuelto para «Mafalda». | La mejor gratis. Mañana o tarde, sol nunca de frente. |
+| **2. Parque o malecón**, caminando y hablando | 3 El cambio · 4 La lista | Caminar con pelo suelto y viento es la imagen del cambio. Celular en la mano, brazo semiestirado. | Día nublado ideal. Sol directo no. |
+| **3. Peluquería habitual**, en el sillón con capa | 7 Canas y mechas | «No iba a dejar de pintarme las canas» dicha en el sillón del salón es irrefutable. Pedir permiso, 10 minutos. | Luz de espejo del salón, de frente. |
+| **4. Cocina o comedor**, frascos sobre la mesa | 6 La revelación · 8 El cajón · 9 Todo a la vez | Investigar con laptop y café; sacar frascos uno por uno (etiquetas tapadas, ninguno de TRRIBÚ). | Ventana de frente, aro de relleno. |
+| **5. Sillón**, café | 2 Quién · 10 El deseo · 11 Nacimiento | Conversación de amiga y la marca. | Ventana de frente. |
+| **6. Terraza, balcón o puerta de casa al salir** | 12 a 14 Cierres | Despedirse saliendo, pelo suelto y movimiento: «esto recién comienza». | Última hora de la tarde. |
+
+Los cuatro hooks (clips 1, 5, 7 y 9) quedan en cuatro locaciones distintas, así cada versión del video puede abrir en un lugar diferente.
+
+### Posición de cámara, igual en todas
+
+- Celular frente a Pao, a la altura de los ojos. La pantalla de la cámara frontal hace de espejo: en los clips de soltarse o amarrarse el pelo, se mira a sí misma y sube la mirada a la lente al terminar la frase.
+- Ventana o luz detrás del celular o a su costado, nunca detrás de Pao.
+- Cada clip dos veces: a 1,5 m (plano medio, se ven las manos) y a 70 cm (plano cercano). En edición alterna como multicámara.
+- Bloqueo AE/AF presionando sobre la cara; Video HDR apagado; modo No molestar.
+
+### Continuidad entre locaciones
+
+- Misma ropa en todas, máximo dos cambios. Color liso, sin logos, tono crema, arena o terracota.
+- Pelo suelto en todo; amarrado solo en los clips del moño.
+- Todo con luz de día: mantiene el tono cálido y luminoso de la marca y permite igualar el color en edición.
+- Fondos neutros: plantas, madera, cielo, pared clara. Sin carteles ni colores fuertes que compitan con el pelo.
+
+### Plan del día
+
+| Momento | Dónde | Qué |
+|---|---|---|
+| 9:00–11:00 | Parque, luego auto en el camino de vuelta | Clips 3, 4 caminando · clips 1, 5 en el auto · tomas caminando sin hablar |
+| 11:30–14:00 | Casa: cocina y sillón, con aro | Clips 6, 8, 9 en la mesa · clips 2, 10, 11 en el sillón |
+| 15:00–16:00 | Peluquería (si hay cita) | Clip 7 |
+| 17:00–18:00 | Terraza o puerta de casa | Clips 12, 13, 14 · tomas de seguridad: sonrisa en silencio, soltarse el pelo, amarrárselo |
+
+Plan B: si la peluquería no se puede, el clip 7 se graba en el auto con el espejito del parasol abierto. Si da vergüenza hablar en el parque, el clip 3 y 4 pasan a la terraza y el parque queda para tomas caminando sin hablar.
+
+### Luz
+
+- Compra recomendada: aro de luz de 10 a 12 pulgadas con trípode y soporte de celular. Resuelve luz de relleno, trípode y altura; sirve para todos los videos hasta el lanzamiento. Temperatura en la posición cálida neutra, nunca la más blanca.
+- La ventana sigue siendo la luz principal; el aro va a un costado, a la altura de la cara, con menos potencia que la ventana.
+- Sin compra: ventana de frente entre 9 y 11, cortina blanca si el sol pega directo, cartulina o sábana blanca del lado contrario para rellenar la sombra.
+- Evitar: luz del techo (sombras bajo los ojos) y lámparas amarillas mezcladas con luz de ventana (piel de dos colores).
