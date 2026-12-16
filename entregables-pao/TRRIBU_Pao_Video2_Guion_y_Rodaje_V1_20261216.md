@@ -138,7 +138,23 @@ Los cuatro hooks (clips 1, 5, 7 y 9) quedan en cuatro locaciones distintas, así
 - Misma ropa en todas, máximo dos cambios. Color liso, sin logos, tono crema, arena o terracota.
 - Pelo suelto en todo; amarrado solo en los clips del moño.
 - Todo con luz de día: mantiene el tono cálido y luminoso de la marca y permite igualar el color en edición.
-- Fondos neutros: plantas, madera, cielo, pared clara. Sin carteles ni colores fuertes que compitan con el pelo.
+- Fondos neutros: lo que haya en casa o en el parque, sin preparar nada (ver «Qué es un fondo neutro»).
+
+### Qué es un fondo neutro
+
+Neutro no quiere decir blanco ni vacío. Quiere decir que nada en el fondo llame más la atención que la cara y el pelo. Blanco puro es lo que menos conviene: se ve a estudio y quita lo de mujer real en su casa.
+
+| Sirve | Molesta |
+|---|---|
+| Pared de la sala del color que sea, cuadro, lámpara, planta, repisa con libros, ventana al costado, cojines | Tele encendida, espejo que refleje la cámara, cartel con letras grandes, pared roja o fucsia, ropa tirada, cocina con platos |
+| En el parque: árboles, pasto, mar, un banco | Gente caminando justo detrás de la cabeza, carteles con texto |
+
+Dos revisiones en la pantalla antes de grabar:
+
+1. ¿Algo «sale» de la cabeza? Enchufe, interruptor, borde de cuadro, lámpara que parece crecer del pelo. Moverse medio metro lo resuelve. (A Carla le quedaron la caja de luz y los interruptores encima.)
+2. ¿Algo del mismo color oscuro que el pelo justo detrás de la cabeza? Si el pelo se pierde contra un mueble oscuro, sentarse donde detrás haya pared clara.
+
+Truco que vale en todas: al menos 1,5 m entre Pao y el fondo. Pegada a la pared se ve plano y se marca la sombra; separada, el fondo se suaviza y ella resalta.
 
 ### Plan del día
 
