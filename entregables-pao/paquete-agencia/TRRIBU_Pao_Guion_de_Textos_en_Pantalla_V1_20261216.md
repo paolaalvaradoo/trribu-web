@@ -12,6 +12,39 @@ Las tres vienen **sin corrección de color, sin textos, sin música**, con los c
 
 ---
 
+## 0. V4 (vigente, 17-dic) · 28.6 s de voz · sin el bloque «me hubiera encantado»
+
+Por decisión de Pao se retira el bloque «A mí me hubiera encantado encontrar una marca que entendiera mi pelo, con la cual me quisiera quedar y que me acompañara en esta etapa». El anuncio pasa de 36.6 s a 28.6 s de voz (37.2 s con las tarjetas de la agencia). Orden: gancho → «Hola, soy Pao y estoy detrás de TRRIBÚ» → «TRRIBÚ es una marca peruana para el cuidado del pelo» → «Creé TRRIBÚ pensando en mi tribu… 40, 50, 60 y más» → «no soy la única» → «Por eso creé TRRIBÚ para nosotras».
+
+Archivos: `TRRIBU_Pao_Fundadora_V4-sin-deseo_COMPLETO_tu-musica_tarjetas-agencia-SIN-SONIDO_20261217.mp4` (listo para publicar) y `..._COMPLETO_SIN-MUSICA_...` (solo voz, para poner música en CapCut). Las tarjetas de la agencia van sin su sonido.
+
+### Subtítulos (banda oscura translúcida, Jost Medium 72 px, palabras clave en dorado #F2D9A6)
+
+| Entrada | Salida | Texto (2 líneas máx.) | Palabra en dorado |
+|---|---|---|---|
+| 0.00 | 2.88 | Con los años empezamos / a cambiar, ¿sí o no? | cambiar |
+| 3.02 | 6.18 | Y nuestro pelo, ojo, / también cambia. | pelo · cambia |
+| 6.37 | 8.88 | Hola, soy Pao y estoy / detrás de TRRIBÚ. | — |
+| 9.06 | 11.48 | TRRIBÚ es una / marca peruana | marca peruana |
+| 11.48 | 13.02 | para el cuidado / del pelo. | — |
+| 13.14 | 15.85 | Creé TRRIBÚ pensando / en mi tribu. Sí, | mi tribu |
+| 16.39 | 18.80 | para ti, para mí, / para las chicas de | — |
+| 18.80 | 21.80 | 40, de 50, de 60 / y más. | 40, de 50, de 60 |
+| 21.87 | 25.78 | Creo que no soy la única / que busca algo parecido. | no soy la única |
+| 25.89 | 28.23 | Por eso creé TRRIBÚ / para nosotras. | para nosotras |
+
+### Sobreimpresiones y gráficos
+
+| Entrada | Salida | Elemento | Posición |
+|---|---|---|---|
+| 0.00 | 6.30 | Titular **¿Tu pelo también *está cambiando*?** | Arriba, borde superior a 300 px |
+| 6.50 | 13.00 | ID **Pao · CREADORA DE TRRIBÚ** | Pastilla abajo-izquierda, base 1190 px |
+| 18.80 | 21.80 | Sobreimpresión **40 · 50 · 60 y más** | Centro-arriba |
+| 25.90 | 28.60 | Logo **TRRIBÚ** y debajo **Para el pelo que está cambiando.** | Centro-arriba |
+| 28.20 | 37.20 | Tarjetas de cierre de la agencia (fundido de 0.4 s, sin sonido) | Pantalla completa |
+
+Las secciones siguientes (V1, V2, Historias) se conservan como historial; la vigente es la V4.
+
 ## 1. Reglas de legibilidad para 40+
 
 Las que se aplican en todo lo que sigue. Si la agencia hace los textos, estas son las instrucciones.
