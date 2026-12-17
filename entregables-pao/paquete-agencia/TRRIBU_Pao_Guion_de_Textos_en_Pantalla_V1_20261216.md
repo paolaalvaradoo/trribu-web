@@ -12,11 +12,13 @@ Las tres vienen **sin corrección de color, sin textos, sin música**, con los c
 
 ---
 
-## 0. V4 (vigente, 17-dic) · 28.6 s de voz · sin el bloque «me hubiera encantado»
+## 0. V5 (vigente, 17-dic) · 24.6 s de voz · sin «me hubiera encantado» ni «no soy la única»
 
-Por decisión de Pao se retira el bloque «A mí me hubiera encantado encontrar una marca que entendiera mi pelo, con la cual me quisiera quedar y que me acompañara en esta etapa». El anuncio pasa de 36.6 s a 28.6 s de voz (37.2 s con las tarjetas de la agencia). Orden: gancho → «Hola, soy Pao y estoy detrás de TRRIBÚ» → «TRRIBÚ es una marca peruana para el cuidado del pelo» → «Creé TRRIBÚ pensando en mi tribu… 40, 50, 60 y más» → «no soy la única» → «Por eso creé TRRIBÚ para nosotras».
+Por decisión de Pao se retira todo el bloque de deseo: «A mí me hubiera encantado encontrar una marca…» y también «Creo que no soy la única que está buscando algo parecido» (sin el primero, «algo parecido» quedaba sin referente). El anuncio pasa de 36.6 s a 24.6 s de voz (33.2 s con las tarjetas de la agencia). Orden: gancho → «Hola, soy Pao y estoy detrás de TRRIBÚ» → «TRRIBÚ es una marca peruana para el cuidado del pelo» → «Creé TRRIBÚ pensando en mi tribu… 40, 50, 60 y más» → «Por eso creé TRRIBÚ para nosotras».
 
-Archivos: `TRRIBU_Pao_Fundadora_V4-sin-deseo_COMPLETO_tu-musica_tarjetas-agencia-SIN-SONIDO_20261217.mp4` (listo para publicar) y `..._COMPLETO_SIN-MUSICA_...` (solo voz, para poner música en CapCut). Las tarjetas de la agencia van sin su sonido.
+Variante **V5b** (21.3 s de voz, 29.9 s con tarjetas): el bloque de la tribu arranca en «para ti, para mí…», para no decir «creé TRRIBÚ» dos veces seguidas. Mismos textos, tiempos corridos 3.27 s antes a partir del segundo 13.1.
+
+Archivos: `TRRIBU_Pao_Fundadora_V5_COMPLETO_tu-musica_tarjetas-agencia-SIN-SONIDO_20261217.mp4` (listo para publicar) y `..._COMPLETO_SIN-MUSICA_...` (solo voz, para poner música en CapCut). Las tarjetas de la agencia van sin su sonido.
 
 ### Subtítulos (banda oscura translúcida, Jost Medium 72 px, palabras clave en dorado #F2D9A6)
 
@@ -30,8 +32,7 @@ Archivos: `TRRIBU_Pao_Fundadora_V4-sin-deseo_COMPLETO_tu-musica_tarjetas-agencia
 | 13.14 | 15.85 | Creé TRRIBÚ pensando / en mi tribu. Sí, | mi tribu |
 | 16.39 | 18.80 | para ti, para mí, / para las chicas de | — |
 | 18.80 | 21.80 | 40, de 50, de 60 / y más. | 40, de 50, de 60 |
-| 21.87 | 25.78 | Creo que no soy la única / que busca algo parecido. | no soy la única |
-| 25.89 | 28.23 | Por eso creé TRRIBÚ / para nosotras. | para nosotras |
+| 21.89 | 24.23 | Por eso creé TRRIBÚ / para nosotras. | para nosotras |
 
 ### Sobreimpresiones y gráficos
 
@@ -40,10 +41,10 @@ Archivos: `TRRIBU_Pao_Fundadora_V4-sin-deseo_COMPLETO_tu-musica_tarjetas-agencia
 | 0.00 | 6.30 | Titular **¿Tu pelo también *está cambiando*?** | Arriba, borde superior a 300 px |
 | 6.50 | 13.00 | ID **Pao · CREADORA DE TRRIBÚ** | Pastilla abajo-izquierda, base 1190 px |
 | 18.80 | 21.80 | Sobreimpresión **40 · 50 · 60 y más** | Centro-arriba |
-| 25.90 | 28.60 | Logo **TRRIBÚ** y debajo **Para el pelo que está cambiando.** | Centro-arriba |
-| 28.20 | 37.20 | Tarjetas de cierre de la agencia (fundido de 0.4 s, sin sonido) | Pantalla completa |
+| 21.90 | 24.60 | Logo **TRRIBÚ** y debajo **Para el pelo que está cambiando.** | Centro-arriba |
+| 24.20 | 33.20 | Tarjetas de cierre de la agencia (fundido de 0.4 s, sin sonido) | Pantalla completa |
 
-Las secciones siguientes (V1, V2, Historias) se conservan como historial; la vigente es la V4.
+Las secciones siguientes (V1, V2, Historias) se conservan como historial; la vigente es la V5.
 
 ## 1. Reglas de legibilidad para 40+
 
